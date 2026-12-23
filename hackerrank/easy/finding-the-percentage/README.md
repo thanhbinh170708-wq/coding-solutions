@@ -33,7 +33,7 @@ Print one line: The average of the marks obtained by the particular student corr
 **Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-23T07:15:39.777Z  
+**Submitted:** 2026-12-23T07:19:21.568Z  
 
 ```py
 if __name__ == '__main__':
