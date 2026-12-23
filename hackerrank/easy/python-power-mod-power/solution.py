@@ -1,0 +1,5 @@
+i = int(input())
+j = int(input())
+k = int(input())
+print(c:=i**j)
+print(c%k)
