@@ -57,7 +57,7 @@ Output the design pattern.
 **Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-24T04:13:30.816Z  
+**Submitted:** 2026-12-24T04:16:45.264Z  
 
 ```py
 k = input().split()
@@ -65,12 +65,12 @@ m = int(k[1])
 end = m-6
 s =".|."
 while len(s) <= end:
-    print(f"{s:-^21}")
+    print(f"{s:-^{m}}")
     s = s + ".|..|."
-print(f"{'WELCOME':-^21}")
+print(f"{'WELCOME':-^{m}}")
 s = s[6:]
 while len(s) >= 3:
-    print(f"{s:-^21}")
+    print(f"{s:-^{m}}")
     s = s[6:]
 
 ```
