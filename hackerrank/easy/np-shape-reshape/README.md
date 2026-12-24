@@ -68,13 +68,13 @@ Print the $3 $X$ 3$ *NumPy* array.
 **Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-24T04:58:55.511Z  
+**Submitted:** 2026-12-24T04:59:30.192Z  
 
 ```py
 import numpy as np 
 m = input().split()
 lis = [int(i) for i in m]
-a = np.reshape(np.array(lis),(3,3))
+a = np.array(lis).reshape(3,3)
 print(a)
 
 
