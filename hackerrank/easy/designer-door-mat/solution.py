@@ -3,10 +3,10 @@ m = int(k[1])
 end = m-6
 s =".|."
 while len(s) <= end:
-    print(f"{s:-^21}")
+    print(f"{s:-^{m}}")
     s = s + ".|..|."
-print(f"{'WELCOME':-^21}")
+print(f"{'WELCOME':-^{m}}")
 s = s[6:]
 while len(s) >= 3:
-    print(f"{s:-^21}")
+    print(f"{s:-^{m}}")
     s = s[6:]
